@@ -1,0 +1,188 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+   background-color: #DDE8E9;
+   font-family: "Iosevka Charon", monospace;
+   
+}
+header{
+    background-color: #93BDD1;
+    align-items:center ;
+    display: flex;
+    justify-content: space-around;
+   font-weight: bolder;
+    height: 107px;
+    display: flex;
+
+    img{
+        width:269px ;
+        height: 69px;
+    }
+
+    .botao{
+       display: inline-block;
+        margin-left: 30px;
+    }
+
+    nav a{
+        padding: 30px;
+        font-size: 32px;
+        color: black;
+        font-weight: lighter;
+        
+    }
+
+    .usuario{
+         display: inline-block;
+
+         img{
+            width:72px ;
+            height: 91px;
+            
+         }
+    }
+
+}
+
+.banner{
+    
+    img{
+        width: 1260px;
+        height: 493px;
+    }
+}
+
+.opiniao{
+    display: flex;
+    background-color: #93BDD1;
+    width:1100px ;
+    height: 301px;
+    justify-content: center;
+    text-align: center;
+    margin-top: 10px;
+    margin-left: 80px;
+    border-radius: 10px;
+    align-content: center;
+    flex-wrap: wrap;
+
+    p{
+        font-size: 20px;
+     
+    }
+}
+
+
+.pe{
+    font-size: 48px;
+    margin-top: 70px;
+    margin-left: 80px;
+}
+
+.juntinhos{
+    display: flex;
+    
+
+    .p2{
+        margin-left: 500px;
+        font-size: 25px;
+        font-weight: bolder;
+        margin-top: 90px;
+    }
+
+    .p1{
+         margin-left: 70px;
+        font-size: 25px;
+        font-weight: bolder;
+        margin-top: 60px;
+    }
+}
+
+.container{
+    display: flex;
+
+    .juntos1{
+        background-color: #93BDD1;
+        width: 440px;
+        height: 300px;
+        margin-left: 50px;
+        margin-top: 20px;
+        border-radius: 10px;
+        font-size: 20px;
+        display: flex;
+        align-content: center;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .juntos2{
+        background-color: #93BDD1;
+        width: 440px;
+        height: 300px;
+        margin-left: 300px;
+        margin-top: 20px;
+        border-radius: 10px;
+        font-size: 20px;
+        display: flex;
+        align-content: center;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+}
+
+.momentose{
+    font-size: 48px;
+    margin-top: 80px;
+    margin-left: 80px;
+}
+
+.momentos{
+    background-color: #93BDD1;
+    display: flex;
+    width:1100px ;
+    height: 301px;
+    justify-content: center;
+    text-align: center;
+    margin-top: 10px;
+    margin-left: 80px;
+    border-radius: 10px;
+    font-size: 20px;
+    display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+     
+
+}
+
+footer{
+    background-color: #93BDD1;
+    height: 96px;
+    width: 100%;
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 30px;
+
+    .um{
+        width: 269px;
+        height: 69px;
+    }
+
+    .dois{
+        width: 100px;
+        height: 80px;
+    }
+}
